@@ -36,6 +36,13 @@ Atualmente, estou aprofundando meus estudos em **Back-end**, buscando unir front
 - Mostrar minha evolução como desenvolvedor  
 - Consolidar minha migração para o **Back-end**
 
+------
+
+### 📌 Projetos :
+- Compartilhar projetos e estudos  
+- Mostrar minha evolução como desenvolvedor  
+- Consolidar minha migração para o **Back-end**
+
 ---
 
 ### 📫 Onde me encontrar
