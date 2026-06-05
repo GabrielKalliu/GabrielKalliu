@@ -39,8 +39,8 @@ Atualmente, estou aprofundando meus estudos em **Back-end**, buscando unir front
 ------
 
 ### 📌 Projetos :
--  Delta Music
-- https://gabrielkalliu.github.io/Deltamusic/
+-  Kalliu Music
+- https://gabrielkalliu.github.io/Kalliu---Music
 - 
 
 ---
