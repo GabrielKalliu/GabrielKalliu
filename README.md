@@ -27,6 +27,8 @@ Atualmente, estou aprofundando meus estudos em **Back-end**, buscando unir front
     src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" />
   <img align="center" alt="CSharp" height="30" width="40"
     src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" />
+  <img align="center" alt="Bootstrap" height="30" width="40"
+    src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" />
 </div>
 
 ---
